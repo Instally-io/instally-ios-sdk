@@ -16,7 +16,8 @@ let package = Package(
     targets: [
         .target(
             name: "Instally",
-            path: "Sources/Instally"
+            path: "Sources/Instally",
+            resources: [.copy("PrivacyInfo.xcprivacy")]
         ),
         .testTarget(
             name: "InstallyTests",
